@@ -1,0 +1,8 @@
+
+chromadb
+ollama
+langchain-text-splitters
+faiss-cpu
+numpy
+scikit-learn
+sentence-transformers
